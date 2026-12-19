@@ -1,0 +1,18 @@
+{
+  "conditions": [
+    "OFF",
+    "Random",
+    "HF-DBS"
+  ],
+  "random_actions_physical": "uniform[-5,5] independently each step",
+  "random_rng_seed": "270000 + evaluation seed",
+  "eval_seeds": [
+    101,
+    102,
+    103
+  ],
+  "neurons": 64,
+  "eval_episode_units": 900.0,
+  "metrics": "Same evaluation_one physics, LFP and PSD calculation as matched PPO conditions.",
+  "metric_caution": "Percentage normalization is paired to each OFF seed; original paper Table 1 uses a different normalization."
+}

@@ -1,0 +1,21 @@
+{
+  "variant": "standard",
+  "seed": 20,
+  "num_steps_requested": 65536,
+  "neurons": 64,
+  "episode_units": 5000.0,
+  "reward_scaling": 0.0001,
+  "n_steps": 512,
+  "batch_size": 128,
+  "n_epochs": 4,
+  "learning_rate": 0.0001,
+  "target_kl": 0.02,
+  "clip_range": 0.2,
+  "dropout_probability_or_fraction": 0.0,
+  "fixed_burst_length": 10,
+  "dropout_seed": 700020,
+  "warning": "Repeat at multiple independent TRAINING seeds for the paper.",
+  "interrupted": false,
+  "finished_steps": 65536,
+  "elapsed_seconds": 881.17
+}

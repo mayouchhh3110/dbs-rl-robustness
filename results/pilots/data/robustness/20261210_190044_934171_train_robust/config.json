@@ -1,0 +1,20 @@
+{
+  "mode": "pilot_training",
+  "variant": "robust",
+  "training_seed": 10,
+  "training_steps_requested": 8192,
+  "training_packet_loss_probability": 0.2,
+  "neurons": 64,
+  "episode_units": 5000.0,
+  "observation_window_counts": 130,
+  "transient_units": 200,
+  "ppo_n_steps": 128,
+  "ppo_learning_rate": 0.0003,
+  "training_reward_scale": 0.0001,
+  "packet_loss_definition": "whole-window observation packet, hold-last, initial zeros",
+  "packet_loss_rng_seed": 700010,
+  "note": "Pilot 64-neuron DBS-Gym, not a full published reproduction.",
+  "elapsed_seconds": 182.3,
+  "interrupted": false,
+  "timesteps_finished": 8192
+}

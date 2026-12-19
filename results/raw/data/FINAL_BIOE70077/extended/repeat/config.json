@@ -1,0 +1,27 @@
+{
+  "status": "POST-HOC mechanism control",
+  "question": "With INTACT observations, does holding the PPO action for k decisions reproduce the effect of observation bursts?",
+  "periods_k": [
+    10,
+    25
+  ],
+  "note": "k=1 equals the main intact evaluation",
+  "train_seeds": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "eval_seeds": [
+    101,
+    102,
+    103
+  ],
+  "written_at": "2026-12-18T05:01:24"
+}

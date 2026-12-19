@@ -1,0 +1,35 @@
+captured_at=2026-12-11T01:10:32Z
+python=Python 3.10.22
+system=Darwin Mac.mynet 24.0.0 Darwin Kernel Version 24.0.0: Mon Aug 12 20:54:26 PDT 2024; root:xnu-11215.1.10~2/RELEASE_ARM64_T8112 arm64
+git_commit=aa0b10b9502e4f62dea755ce6468da024235c319
+git_status_begin
+?? FINAL_RESEARCH_PROTOCOL.md
+?? README_START_HERE.txt
+?? __pycache__/
+?? continue_ppo.py
+?? data/FINAL_BIOE70077/
+?? data/reproduction_env0/
+?? data/robustness/
+?? data/robustness_bursts/
+?? dbs_burst_loss.py
+?? dbs_burst_loss_stable.py
+?? dbs_fasttrack.py
+?? dbs_signal_loss.py
+?? diagnose_ppo_critic.py
+?? environment/__pycache__/env.cpython-310.pyc
+?? environment/__pycache__/utils.cpython-310.pyc
+?? environment/env_configs/__pycache__/env0.cpython-310.pyc
+?? environment/env_configs/__pycache__/env1.cpython-310.pyc
+?? inspect_ppo_actions.py
+?? pilot_comparison.csv
+?? plot_final_results.py
+?? ppo_test_128_neurons.zip
+?? ppo_test_2048_steps.zip
+?? ppo_test_64_neurons.zip
+?? reproduce_env0.py
+?? reproduce_env0_fast.py
+?? run_final_baselines.py
+?? run_final_evaluation.sh
+?? run_final_training.sh
+?? smoke_test_ppo.py
+git_status_end

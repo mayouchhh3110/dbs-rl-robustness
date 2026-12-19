@@ -1,0 +1,39 @@
+[2026-12-19 00:45:26] PART A1: persistence-aware PPO training (two in parallel)
+[2026-12-19 00:45:26] START persistent seed 20
+[2026-12-19 00:45:26] START persistent seed 21
+[2026-12-19 01:03:09] FINISHED persistent seed 21
+[2026-12-19 01:03:09] FINISHED persistent seed 20
+[2026-12-19 01:03:09] START persistent seed 23
+[2026-12-19 01:03:09] START persistent seed 22
+[2026-12-19 01:23:08] FINISHED persistent seed 23
+[2026-12-19 01:23:08] FINISHED persistent seed 22
+[2026-12-19 01:23:08] START persistent seed 25
+[2026-12-19 01:23:08] START persistent seed 24
+[2026-12-19 01:40:58] FINISHED persistent seed 25
+[2026-12-19 01:40:58] FINISHED persistent seed 24
+[2026-12-19 01:40:58] START persistent seed 27
+[2026-12-19 01:40:58] START persistent seed 26
+[2026-12-19 01:57:22] FINISHED persistent seed 27
+[2026-12-19 01:57:22] FINISHED persistent seed 26
+[2026-12-19 01:57:22] START persistent seed 29
+[2026-12-19 01:57:22] START persistent seed 28
+[2026-12-19 02:14:28] FINISHED persistent seed 28
+[2026-12-19 02:14:28] FINISHED persistent seed 29
+[2026-12-19 02:14:28] PART A2: persistence-aware PPO evaluation
+[2026-12-19 04:38:07] PART A done
+[2026-12-19 04:38:07] PART B: 4x budget, seeds 25-29 (then analysis + zip)
+[2026-12-19 04:47:02] PART A1: persistence-aware PPO training (two in parallel)
+[2026-12-19 04:47:02] SKIP persistent seed 21
+[2026-12-19 04:47:02] SKIP persistent seed 20
+[2026-12-19 04:47:02] SKIP persistent seed 22
+[2026-12-19 04:47:02] SKIP persistent seed 23
+[2026-12-19 04:47:02] SKIP persistent seed 25
+[2026-12-19 04:47:02] SKIP persistent seed 24
+[2026-12-19 04:47:02] SKIP persistent seed 27
+[2026-12-19 04:47:02] SKIP persistent seed 26
+[2026-12-19 04:47:02] SKIP persistent seed 28
+[2026-12-19 04:47:02] SKIP persistent seed 29
+[2026-12-19 04:47:02] PART A2: persistence-aware PPO evaluation
+[2026-12-19 04:47:09] PART A done
+[2026-12-19 04:47:09] PART B: 4x budget, seeds 25-29 (then analysis + zip)
+[2026-12-19 13:40:21] NIGHT 3 FINISHED

@@ -1,0 +1,357 @@
+OUTPUT_FOLDER=data/FINAL_BIOE70077/persistent_runs/20261219_015724_890141_repeat8_seed28
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+Using cpu device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+DBS affects 64 neurons, min=0.654 & max=1.0
+----------------------------
+| time/              |     |
+|    fps             | 6   |
+|    iterations      | 1   |
+|    time_elapsed    | 76  |
+|    total_timesteps | 512 |
+----------------------------
+DBS affects 64 neurons, min=0.654 & max=1.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 695          |
+|    ep_rew_mean          | -39.6        |
+| time/                   |              |
+|    fps                  | 6            |
+|    iterations           | 2            |
+|    time_elapsed         | 153          |
+|    total_timesteps      | 1024         |
+| train/                  |              |
+|    approx_kl            | 9.258161e-06 |
+|    clip_fraction        | 0            |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -1.42        |
+|    explained_variance   | -3.48        |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.342        |
+|    n_updates            | 4            |
+|    policy_gradient_loss | -0.00057     |
+|    std                  | 0.999        |
+|    value_loss           | 0.886        |
+------------------------------------------
+DBS affects 64 neurons, min=0.654 & max=1.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 695          |
+|    ep_rew_mean          | -39.7        |
+| time/                   |              |
+|    fps                  | 6            |
+|    iterations           | 3            |
+|    time_elapsed         | 228          |
+|    total_timesteps      | 1536         |
+| train/                  |              |
+|    approx_kl            | 5.654758e-06 |
+|    clip_fraction        | 0            |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -1.42        |
+|    explained_variance   | -0.726       |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.464        |
+|    n_updates            | 8            |
+|    policy_gradient_loss | -0.000294    |
+|    std                  | 0.999        |
+|    value_loss           | 1.01         |
+------------------------------------------
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 695           |
+|    ep_rew_mean          | -39.7         |
+| time/                   |               |
+|    fps                  | 8             |
+|    iterations           | 4             |
+|    time_elapsed         | 239           |
+|    total_timesteps      | 2048          |
+| train/                  |               |
+|    approx_kl            | 1.2947596e-05 |
+|    clip_fraction        | 0             |
+|    clip_range           | 0.2           |
+|    entropy_loss         | -1.42         |
+|    explained_variance   | -0.587        |
+|    learning_rate        | 0.0001        |
+|    loss                 | 0.328         |
+|    n_updates            | 12            |
+|    policy_gradient_loss | -0.000525     |
+|    std                  | 1             |
+|    value_loss           | 0.821         |
+-------------------------------------------
+DBS affects 64 neurons, min=0.654 & max=1.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 695           |
+|    ep_rew_mean          | -39.3         |
+| time/                   |               |
+|    fps                  | 7             |
+|    iterations           | 5             |
+|    time_elapsed         | 322           |
+|    total_timesteps      | 2560          |
+| train/                  |               |
+|    approx_kl            | 2.1320186e-05 |
+|    clip_fraction        | 0             |
+|    clip_range           | 0.2           |
+|    entropy_loss         | -1.42         |
+|    explained_variance   | -2.49         |
+|    learning_rate        | 0.0001        |
+|    loss                 | 0.343         |
+|    n_updates            | 16            |
+|    policy_gradient_loss | -0.000818     |
+|    std                  | 1             |
+|    value_loss           | 0.759         |
+-------------------------------------------
+DBS affects 64 neurons, min=0.654 & max=1.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 695           |
+|    ep_rew_mean          | -39.7         |
+| time/                   |               |
+|    fps                  | 7             |
+|    iterations           | 6             |
+|    time_elapsed         | 397           |
+|    total_timesteps      | 3072          |
+| train/                  |               |
+|    approx_kl            | 2.7957605e-05 |
+|    clip_fraction        | 0             |
+|    clip_range           | 0.2           |
+|    entropy_loss         | -1.42         |
+|    explained_variance   | -0.593        |
+|    learning_rate        | 0.0001        |
+|    loss                 | 0.366         |
+|    n_updates            | 20            |
+|    policy_gradient_loss | -0.000876     |
+|    std                  | 1             |
+|    value_loss           | 0.861         |
+-------------------------------------------
+DBS affects 64 neurons, min=0.654 & max=1.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 695           |
+|    ep_rew_mean          | -39.9         |
+| time/                   |               |
+|    fps                  | 7             |
+|    iterations           | 7             |
+|    time_elapsed         | 469           |
+|    total_timesteps      | 3584          |
+| train/                  |               |
+|    approx_kl            | 3.2591517e-05 |
+|    clip_fraction        | 0             |
+|    clip_range           | 0.2           |
+|    entropy_loss         | -1.42         |
+|    explained_variance   | -0.31         |
+|    learning_rate        | 0.0001        |
+|    loss                 | 0.413         |
+|    n_updates            | 24            |
+|    policy_gradient_loss | -0.000963     |
+|    std                  | 1             |
+|    value_loss           | 0.988         |
+-------------------------------------------
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 695           |
+|    ep_rew_mean          | -39.9         |
+| time/                   |               |
+|    fps                  | 8             |
+|    iterations           | 8             |
+|    time_elapsed         | 480           |
+|    total_timesteps      | 4096          |
+| train/                  |               |
+|    approx_kl            | 2.8904644e-05 |
+|    clip_fraction        | 0             |
+|    clip_range           | 0.2           |
+|    entropy_loss         | -1.42         |
+|    explained_variance   | -0.487        |
+|    learning_rate        | 0.0001        |
+|    loss                 | 0.419         |
+|    n_updates            | 28            |
+|    policy_gradient_loss | -0.000747     |
+|    std                  | 1             |
+|    value_loss           | 0.937         |
+-------------------------------------------
+DBS affects 64 neurons, min=0.654 & max=1.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 695          |
+|    ep_rew_mean          | -39.8        |
+| time/                   |              |
+|    fps                  | 8            |
+|    iterations           | 9            |
+|    time_elapsed         | 558          |
+|    total_timesteps      | 4608         |
+| train/                  |              |
+|    approx_kl            | 3.654172e-05 |
+|    clip_fraction        | 0            |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -1.42        |
+|    explained_variance   | -1.07        |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.262        |
+|    n_updates            | 32           |
+|    policy_gradient_loss | -0.00104     |
+|    std                  | 1.01         |
+|    value_loss           | 0.626        |
+------------------------------------------
+DBS affects 64 neurons, min=0.654 & max=1.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 695          |
+|    ep_rew_mean          | -39.7        |
+| time/                   |              |
+|    fps                  | 8            |
+|    iterations           | 10           |
+|    time_elapsed         | 637          |
+|    total_timesteps      | 5120         |
+| train/                  |              |
+|    approx_kl            | 2.898497e-05 |
+|    clip_fraction        | 0            |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -1.43        |
+|    explained_variance   | -0.499       |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.452        |
+|    n_updates            | 36           |
+|    policy_gradient_loss | -0.000718    |
+|    std                  | 1.01         |
+|    value_loss           | 0.815        |
+------------------------------------------
+DBS affects 64 neurons, min=0.654 & max=1.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 695           |
+|    ep_rew_mean          | -39.7         |
+| time/                   |               |
+|    fps                  | 7             |
+|    iterations           | 11            |
+|    time_elapsed         | 719           |
+|    total_timesteps      | 5632          |
+| train/                  |               |
+|    approx_kl            | 3.1261123e-05 |
+|    clip_fraction        | 0             |
+|    clip_range           | 0.2           |
+|    entropy_loss         | -1.43         |
+|    explained_variance   | -0.62         |
+|    learning_rate        | 0.0001        |
+|    loss                 | 0.317         |
+|    n_updates            | 40            |
+|    policy_gradient_loss | -0.00072      |
+|    std                  | 1.01          |
+|    value_loss           | 0.817         |
+-------------------------------------------
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 695           |
+|    ep_rew_mean          | -39.7         |
+| time/                   |               |
+|    fps                  | 8             |
+|    iterations           | 12            |
+|    time_elapsed         | 731           |
+|    total_timesteps      | 6144          |
+| train/                  |               |
+|    approx_kl            | 6.4564054e-05 |
+|    clip_fraction        | 0             |
+|    clip_range           | 0.2           |
+|    entropy_loss         | -1.43         |
+|    explained_variance   | -0.656        |
+|    learning_rate        | 0.0001        |
+|    loss                 | 0.353         |
+|    n_updates            | 44            |
+|    policy_gradient_loss | -0.00133      |
+|    std                  | 1.01          |
+|    value_loss           | 0.767         |
+-------------------------------------------
+DBS affects 64 neurons, min=0.654 & max=1.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 695         |
+|    ep_rew_mean          | -39.8       |
+| time/                   |             |
+|    fps                  | 8           |
+|    iterations           | 13          |
+|    time_elapsed         | 804         |
+|    total_timesteps      | 6656        |
+| train/                  |             |
+|    approx_kl            | 8.07771e-05 |
+|    clip_fraction        | 0           |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.43       |
+|    explained_variance   | -0.708      |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.349       |
+|    n_updates            | 48          |
+|    policy_gradient_loss | -0.00161    |
+|    std                  | 1.01        |
+|    value_loss           | 0.705       |
+-----------------------------------------
+DBS affects 64 neurons, min=0.654 & max=1.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 695           |
+|    ep_rew_mean          | -39.9         |
+| time/                   |               |
+|    fps                  | 8             |
+|    iterations           | 14            |
+|    time_elapsed         | 878           |
+|    total_timesteps      | 7168          |
+| train/                  |               |
+|    approx_kl            | 7.4854586e-05 |
+|    clip_fraction        | 0             |
+|    clip_range           | 0.2           |
+|    entropy_loss         | -1.43         |
+|    explained_variance   | -0.261        |
+|    learning_rate        | 0.0001        |
+|    loss                 | 0.443         |
+|    n_updates            | 52            |
+|    policy_gradient_loss | -0.000943     |
+|    std                  | 1.01          |
+|    value_loss           | 0.94          |
+-------------------------------------------
+DBS affects 64 neurons, min=0.654 & max=1.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 695          |
+|    ep_rew_mean          | -39.8        |
+| time/                   |              |
+|    fps                  | 8            |
+|    iterations           | 15           |
+|    time_elapsed         | 951          |
+|    total_timesteps      | 7680         |
+| train/                  |              |
+|    approx_kl            | 0.0001252169 |
+|    clip_fraction        | 0            |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -1.43        |
+|    explained_variance   | -1.61        |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.363        |
+|    n_updates            | 56           |
+|    policy_gradient_loss | -0.00203     |
+|    std                  | 1.01         |
+|    value_loss           | 0.838        |
+------------------------------------------
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 695           |
+|    ep_rew_mean          | -39.8         |
+| time/                   |               |
+|    fps                  | 8             |
+|    iterations           | 16            |
+|    time_elapsed         | 963           |
+|    total_timesteps      | 8192          |
+| train/                  |               |
+|    approx_kl            | 0.00014516024 |
+|    clip_fraction        | 0             |
+|    clip_range           | 0.2           |
+|    entropy_loss         | -1.43         |
+|    explained_variance   | -0.996        |
+|    learning_rate        | 0.0001        |
+|    loss                 | 0.314         |
+|    n_updates            | 60            |
+|    policy_gradient_loss | -0.00206      |
+|    std                  | 1.01          |
+|    value_loss           | 0.674         |
+-------------------------------------------
+MODEL_SAVED=data/FINAL_BIOE70077/persistent_runs/20261219_015724_890141_repeat8_seed28/ppo_last.zip
+TRAINING_BUDGET_CONFIRMED 65536 env steps

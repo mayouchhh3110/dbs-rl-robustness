@@ -1,0 +1,86 @@
+OUTPUT_FOLDER=data/FINAL_BIOE70077/evaluations/20261218_021920_053159_evaluation
+Compare clean-trained and selected dropout-trained PPO under BURST outages (see checkpoint configs).
+Action steps per trial=1000; target lost fraction=20%.
+This does NOT train new PPO models. Initializing each simulator is expensive.
+SEED=101
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  OFF                 beta=1.11635 | mean|u|=0.000 | loss=0.0% | steps=1000
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_intact     beta=1.02227 | mean|u|=2.613 | loss=0.0% | steps=1000
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_intact       beta=0.998361 | mean|u|=2.732 | loss=0.0% | steps=1000
+  BURST_LENGTH=10 | lost=200/1000 (20.0%) | full_blackouts=20
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_burst10    beta=1.01982 | mean|u|=2.005 | loss=20.0% | steps=1000
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_burst10      beta=0.935727 | mean|u|=2.716 | loss=20.0% | steps=1000
+  BURST_LENGTH=25 | lost=200/1000 (20.0%) | full_blackouts=8
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_burst25    beta=0.954626 | mean|u|=2.218 | loss=20.0% | steps=1000
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_burst25      beta=0.937259 | mean|u|=2.681 | loss=20.0% | steps=1000
+SEED=102
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  OFF                 beta=1.12575 | mean|u|=0.000 | loss=0.0% | steps=1000
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_intact     beta=1.05016 | mean|u|=2.663 | loss=0.0% | steps=1000
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_intact       beta=1.03946 | mean|u|=2.920 | loss=0.0% | steps=1000
+  BURST_LENGTH=10 | lost=200/1000 (20.0%) | full_blackouts=20
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_burst10    beta=1.02187 | mean|u|=2.151 | loss=20.0% | steps=1000
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_burst10      beta=0.940147 | mean|u|=2.806 | loss=20.0% | steps=1000
+  BURST_LENGTH=25 | lost=200/1000 (20.0%) | full_blackouts=8
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_burst25    beta=0.951111 | mean|u|=2.320 | loss=20.0% | steps=1000
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_burst25      beta=0.911212 | mean|u|=2.721 | loss=20.0% | steps=1000
+SEED=103
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  OFF                 beta=1.27791 | mean|u|=0.000 | loss=0.0% | steps=1000
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_intact     beta=1.16723 | mean|u|=2.617 | loss=0.0% | steps=1000
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_intact       beta=1.22338 | mean|u|=2.854 | loss=0.0% | steps=1000
+  BURST_LENGTH=10 | lost=200/1000 (20.0%) | full_blackouts=20
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_burst10    beta=1.14314 | mean|u|=2.104 | loss=20.0% | steps=1000
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_burst10      beta=1.02641 | mean|u|=2.971 | loss=20.0% | steps=1000
+  BURST_LENGTH=25 | lost=200/1000 (20.0%) | full_blackouts=8
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_burst25    beta=1.13306 | mean|u|=2.174 | loss=20.0% | steps=1000
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_burst25      beta=1.04138 | mean|u|=2.828 | loss=20.0% | steps=1000
+
+COMPARISON (beta as % of same-seed OFF; LOWER better):
+  standard_intact       beta= 92.07% of OFF | mean|u|=2.631 | dropped=0.0%
+  robust_intact         beta= 92.50% of OFF | mean|u|=2.835 | dropped=0.0%
+  standard_burst10      beta= 90.53% of OFF | mean|u|=2.087 | dropped=20.0%
+  robust_burst10        beta= 82.55% of OFF | mean|u|=2.831 | dropped=20.0%
+  standard_burst25      beta= 86.22% of OFF | mean|u|=2.237 | dropped=20.0%
+  robust_burst25        beta= 82.13% of OFF | mean|u|=2.743 | dropped=20.0%
+EVALUATION_SAVED=data/FINAL_BIOE70077/evaluations/20261218_021920_053159_evaluation/evaluation.csv
+Interpret only as a pilot; paired evaluation seeds alone do NOT replace independent training seeds.

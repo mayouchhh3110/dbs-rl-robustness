@@ -1,0 +1,15 @@
+{
+  "status": "POST-HOC exploratory: persistence-aware PPO",
+  "k": 8,
+  "eval_seeds": [
+    101,
+    102,
+    103
+  ],
+  "conditions": {
+    "persistent_intact": "trained k=8 policy, intact obs.",
+    "persistent_burst25": "same, 20% loss in 25-step bursts, LOCF",
+    "standard_hold8": "standard 65,536-step policy, intact obs., action held 8 decisions"
+  },
+  "written_at": "2026-12-19T04:47:03"
+}

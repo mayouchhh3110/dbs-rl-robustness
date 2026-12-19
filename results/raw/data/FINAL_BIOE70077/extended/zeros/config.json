@@ -1,0 +1,30 @@
+{
+  "status": "POST-HOC exploratory, extends the single-seed pilot to all agents and eval seeds",
+  "question": "Is the beta change under observation loss specific to LOCF imputation?",
+  "imputation": "all-zero window for every lost decision; LOCF counterpart = main evaluation",
+  "masks": "dbs_burst_loss_stable.schedule(): identical masks to the main evaluation",
+  "burst_lengths": [
+    10,
+    25
+  ],
+  "loss_fraction": 0.2,
+  "train_seeds": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "eval_seeds": [
+    101,
+    102,
+    103
+  ],
+  "model_weights_changed": false,
+  "written_at": "2026-12-18T03:10:50"
+}

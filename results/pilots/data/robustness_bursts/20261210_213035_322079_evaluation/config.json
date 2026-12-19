@@ -1,0 +1,21 @@
+{
+  "goal": "Check whether contiguous telemetry blackouts cause different beta outcomes",
+  "standard_model": "data/reproduction_env0/20261210_180756_925257_train_fasttrack/ppo_last.zip",
+  "robust_model": "data/robustness/20261210_190044_934171_train_robust/ppo_last.zip",
+  "robust_model_training": "Existing IID dropout PPO, NOT burst-trained PPO unless a burst-trained file is supplied",
+  "seeds": [
+    42
+  ],
+  "neurons": 64,
+  "eval_episode_units": 900.0,
+  "eval_action_steps": 1000,
+  "loss_fraction_target": 0.2,
+  "burst_lengths": [
+    10,
+    25
+  ],
+  "drop_definition": "consecutive entirely missing LFP packets, hold last successfully received window",
+  "paired_masks": "same seed+burst length => exact same mask for both models",
+  "reward_true_neural_signals": true,
+  "warning": "Single training seed and short training horizon, exploratory only."
+}

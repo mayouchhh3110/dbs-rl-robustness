@@ -1,0 +1,22 @@
+{
+  "status": "POST-HOC EXPLORATORY (not prespecified)",
+  "question": "Does LOCF imputation explain the paradoxical suppression under observation loss?",
+  "new_condition": "zero-valued full-window observation for 25-step burst losses",
+  "old_conditions_reused": [
+    "intact",
+    "LOCF under 25-step burst loss"
+  ],
+  "train_seeds": [
+    20,
+    21,
+    22
+  ],
+  "eval_seed": 101,
+  "burst_length": 25,
+  "loss_fraction": 0.2,
+  "num_steps": 1000,
+  "eval_units": 900.0,
+  "neurons": 64,
+  "model_weights_changed": false,
+  "note": "Only one simulation seed; insufficient to support broad claims. Both imputation rules are policy inputs only, with true neural dynamics/reward unchanged."
+}

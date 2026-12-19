@@ -1,0 +1,23 @@
+{
+ "seed": 103,
+ "steps": 1000,
+ "imputation": "zeros",
+ "loss_fraction": 0.2,
+ "beta_power": 1.0346963516156418,
+ "beta_power_unfiltered": 0.18310113140503867,
+ "reward_raw_total": -1794804.9633879273,
+ "seconds_elapsed": 55.53,
+ "mean_absolute_stimulation": 4.254969163862988,
+ "mean_signed_stimulation": 1.0395167532470078,
+ "mean_squared_stimulation": 19.580339895904643,
+ "stimulation_std": 4.301132968837797,
+ "action_lag1_autocorr": 0.43153849088690593,
+ "fraction_repeated_actions": 0.6406406406406406,
+ "mean_abs_action_change": 2.48277943158099,
+ "family": "budget_zeros",
+ "method": "standard",
+ "train_seed": 23,
+ "burst": 25,
+ "sim_seed": 103,
+ "key": "standard_train23_burst25_zeros_seed103"
+}

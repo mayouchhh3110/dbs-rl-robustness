@@ -1,0 +1,48 @@
+{
+  "source_paper": "Kuzmina et al., KDD 2025, DOI 10.1145/3711896.3737397",
+  "source_repository": "https://github.com/NevVerVer/DBS-Gym",
+  "upstream_git_commit": "aa0b10b9502e4f62dea755ce6468da024235c319",
+  "mode": "train",
+  "neurons": 64,
+  "original_neurons": 512,
+  "original_grid_size": [
+    8,
+    8,
+    8
+  ],
+  "new_grid_size": [
+    4,
+    4,
+    4
+  ],
+  "original_total_episode_len": 5000,
+  "episode_units": 180.0,
+  "observation_window_counts": 130,
+  "transient_units": 200.0,
+  "evaluation_seeds": [
+    42,
+    43,
+    44
+  ],
+  "train_seed": 10,
+  "training_timesteps": 4096,
+  "beta_frequency_band_hz": [
+    12.5,
+    21.0
+  ],
+  "beta_method": "Original aDBS_RL/evaluate_HF_DBS.py spectral estimator, and raw check",
+  "energy_method": "sum absolute applied amplitudes, analogous to original evaluator",
+  "physical_action_bounds": [
+    -5,
+    5
+  ],
+  "note": "Reduced-scale diagnostic, not an exact published-score reproduction. HF-DBS is modeled as action=+1 at every environment step.",
+  "hardware": "macOS-15.0-arm64-arm-64bit",
+  "processor": "arm",
+  "python": "3.10.22 (main, Oct 29 2026, 20:29:19) [Clang 20.1.8 ]",
+  "numpy": "2.2.4",
+  "jax": "0.5.3",
+  "gymnasium": "1.1.1",
+  "stable_baselines3": "2.7.0",
+  "torch": "2.14.1"
+}

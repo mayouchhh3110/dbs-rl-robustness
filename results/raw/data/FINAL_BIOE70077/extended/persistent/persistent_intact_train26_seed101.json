@@ -1,0 +1,22 @@
+{
+ "seed": 101,
+ "steps": 1000,
+ "imputation": "locf",
+ "loss_fraction": 0.0,
+ "beta_power": 1.1091748229736609,
+ "beta_power_unfiltered": 0.1970740607141073,
+ "reward_raw_total": -1917538.19895747,
+ "seconds_elapsed": 52.99,
+ "mean_absolute_stimulation": 0.33010082513093947,
+ "mean_signed_stimulation": -0.017149606253951788,
+ "mean_squared_stimulation": 0.13488333641193587,
+ "stimulation_std": 0.3668640448684911,
+ "action_lag1_autocorr": 0.9553610718682627,
+ "fraction_repeated_actions": 0.8758758758758759,
+ "mean_abs_action_change": 0.032524067919712525,
+ "family": "persistent",
+ "condition": "persistent_intact",
+ "train_seed": 26,
+ "sim_seed": 101,
+ "key": "persistent_intact_train26_seed101"
+}

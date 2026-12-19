@@ -1,0 +1,22 @@
+{
+  "status": "POST-HOC budget control: action held 25 decisions, intact observations",
+  "k": 25,
+  "eval_seeds": [
+    101,
+    102,
+    103
+  ],
+  "train_seeds": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "written_at": "2026-12-19T12:44:24"
+}

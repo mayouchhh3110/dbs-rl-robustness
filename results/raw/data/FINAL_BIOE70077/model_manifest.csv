@@ -1,0 +1,7 @@
+training_variant,seed,steps,model_path,log_path
+standard,20,65536,data/robustness_bursts/20261211_011035_517279_train_standard/ppo_last.zip,data/FINAL_BIOE70077/train_logs/standard_seed20_steps65536.log
+burst,20,65536,data/robustness_bursts/20261211_065429_447091_train_burst/ppo_last.zip,data/FINAL_BIOE70077/train_logs/burst_seed20_steps65536.log
+standard,21,65536,data/robustness_bursts/20261211_130633_916144_train_standard/ppo_last.zip,data/FINAL_BIOE70077/train_logs/standard_seed21_steps65536.log
+burst,21,65536,data/robustness_bursts/20261211_133039_943417_train_burst/ppo_last.zip,data/FINAL_BIOE70077/train_logs/burst_seed21_steps65536.log
+standard,22,65536,data/robustness_bursts/20261211_140938_839443_train_standard/ppo_last.zip,data/FINAL_BIOE70077/train_logs/standard_seed22_steps65536.log
+burst,22,65536,data/robustness_bursts/20261211_143427_920224_train_burst/ppo_last.zip,data/FINAL_BIOE70077/train_logs/burst_seed22_steps65536.log

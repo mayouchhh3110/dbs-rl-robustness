@@ -1,0 +1,23 @@
+{
+  "goal": "Check whether contiguous telemetry blackouts cause different beta outcomes",
+  "standard_model": "data/FINAL_BIOE70077/budget_runs/20261218_111732_907155_train_standard/ppo_last.zip",
+  "robust_model": "data/FINAL_BIOE70077/budget_runs/20261218_111732_907155_train_burst/ppo_last.zip",
+  "robust_model_training": "User-selected robust checkpoint; use its training config to verify the dropout training regime",
+  "seeds": [
+    101,
+    102,
+    103
+  ],
+  "neurons": 64,
+  "eval_episode_units": 900.0,
+  "eval_action_steps": 1000,
+  "loss_fraction_target": 0.2,
+  "burst_lengths": [
+    10,
+    25
+  ],
+  "drop_definition": "consecutive entirely missing LFP packets, hold last successfully received window",
+  "paired_masks": "same seed+burst length => exact same mask for both models",
+  "reward_true_neural_signals": true,
+  "warning": "Each CSV contains one training-seed pair; aggregate at least 3 independent training seeds. This is a scaled study."
+}

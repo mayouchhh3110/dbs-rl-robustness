@@ -1,0 +1,21 @@
+{
+  "experiment_type": "long_episode_ppo_diagnostic",
+  "reason": "Testing whether repeating a 200-unit transient every 200 actions dominates runtime",
+  "neurons": 64,
+  "original_neurons": 512,
+  "episode_units": 5000,
+  "previous_diagnostic_episode_units": 180,
+  "upstream_episode_units": 5000,
+  "observe_wind_counts": 130,
+  "transient_state_len": 200,
+  "training_reward_scale": 0.0001,
+  "training_seed": 10,
+  "timesteps_requested_this_run": 8192,
+  "resume_model": null,
+  "cpu_threads": 1,
+  "platform": "macOS-15.0-arm64-arm-64bit",
+  "caution": "PPO results from this training horizon are not directly a reproduction of the original 512-neuron 500k-step result.",
+  "elapsed_seconds": 143.12,
+  "interrupted": false,
+  "cumulative_timesteps": 8192
+}

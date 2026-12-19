@@ -1,0 +1,21 @@
+{
+  "status": "POST-HOC budget control: learning curve to 262,144 steps",
+  "checkpoint_every": 32768,
+  "observations": "intact",
+  "eval_seeds": [
+    101
+  ],
+  "train_seeds": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "written_at": "2026-12-19T11:31:56"
+}

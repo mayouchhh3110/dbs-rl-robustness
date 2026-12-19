@@ -1,0 +1,113 @@
+===== PART controls =====
+CONTROLS sim seed 101
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_-1.00_seed101                                     beta=0.003892 |u|=5.00 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_-0.50_seed101                                     beta=0.2888 |u|=2.50 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_-0.25_seed101                                     beta=0.9198 |u|=1.25 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_+0.00_seed101                                     beta=1.116 |u|=0.00 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_+0.25_seed101                                     beta=1.142 |u|=1.25 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_+0.50_seed101                                     beta=0.9339 |u|=2.50 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_+1.00_seed101                                     beta=0.004341 |u|=5.00 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  heldrandom_k1_seed101                                   beta=1.009 |u|=2.44 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  heldrandom_k5_seed101                                   beta=0.7638 |u|=2.38 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  heldrandom_k10_seed101                                  beta=0.5998 |u|=2.65 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  heldrandom_k25_seed101                                  beta=0.6281 |u|=2.43 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  heldrandom_k50_seed101                                  beta=0.6633 |u|=2.45 (53s)
+CONTROLS sim seed 102
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_-1.00_seed102                                     beta=0.003812 |u|=5.00 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_-0.50_seed102                                     beta=0.2059 |u|=2.50 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_-0.25_seed102                                     beta=0.9281 |u|=1.25 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_+0.00_seed102                                     beta=1.126 |u|=0.00 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_+0.25_seed102                                     beta=1.15 |u|=1.25 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_+0.50_seed102                                     beta=0.9452 |u|=2.50 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_+1.00_seed102                                     beta=0.008759 |u|=5.00 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  heldrandom_k1_seed102                                   beta=1.019 |u|=2.56 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  heldrandom_k5_seed102                                   beta=0.76 |u|=2.75 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  heldrandom_k10_seed102                                  beta=0.6615 |u|=2.66 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  heldrandom_k25_seed102                                  beta=0.4744 |u|=2.75 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  heldrandom_k50_seed102                                  beta=0.3903 |u|=2.82 (53s)
+CONTROLS sim seed 103
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_-1.00_seed103                                     beta=0.002903 |u|=5.00 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_-0.50_seed103                                     beta=0.3802 |u|=2.50 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_-0.25_seed103                                     beta=1.063 |u|=1.25 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_+0.00_seed103                                     beta=1.278 |u|=0.00 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_+0.25_seed103                                     beta=1.334 |u|=1.25 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_+0.50_seed103                                     beta=1.101 |u|=2.50 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  const_+1.00_seed103                                     beta=0.005837 |u|=5.00 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  heldrandom_k1_seed103                                   beta=1.154 |u|=2.44 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  heldrandom_k5_seed103                                   beta=0.8601 |u|=2.38 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  heldrandom_k10_seed103                                  beta=0.8033 |u|=2.29 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  heldrandom_k25_seed103                                  beta=0.648 |u|=2.55 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  heldrandom_k50_seed103                                  beta=0.7063 |u|=2.32 (55s)
+===== DONE controls =====

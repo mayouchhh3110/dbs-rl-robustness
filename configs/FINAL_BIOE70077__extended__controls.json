@@ -1,0 +1,29 @@
+{
+  "status": "POST-HOC mechanism control (no learning)",
+  "question": "Does temporally persistent stimulation lower beta independently of PPO?",
+  "constant_normalised_amplitudes": [
+    -1.0,
+    -0.5,
+    -0.25,
+    0.0,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "held_random_periods_k": [
+    1,
+    5,
+    10,
+    25,
+    50
+  ],
+  "held_random_rng_seed": "270000 + evaluation seed (k=1 reproduces the Random reference exactly)",
+  "eval_seeds": [
+    101,
+    102,
+    103
+  ],
+  "eval_units": 900.0,
+  "neurons": 64,
+  "written_at": "2026-12-18T02:38:15"
+}

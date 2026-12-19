@@ -1,0 +1,16 @@
+{
+  "status": "POST-HOC learning-curve evaluation of checkpoints saved during the frozen training runs",
+  "checkpoint_steps": [
+    8192,
+    16384,
+    32768,
+    49152,
+    65536
+  ],
+  "observations": "intact",
+  "eval_seeds": [
+    101
+  ],
+  "note": "65536 = final model (ppo_last.zip); doubles as a determinism check against the main evaluation",
+  "written_at": "2026-12-18T06:51:49"
+}

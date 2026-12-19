@@ -1,0 +1,21 @@
+{
+  "variant": "persistent_repeat8",
+  "seed": 26,
+  "env_steps_budget": 65536,
+  "ppo_steps": 8192,
+  "action_repeat_k": 8,
+  "reward_per_choice": "mean of the k step rewards",
+  "neurons": 64,
+  "episode_units": 5000.0,
+  "reward_scale": 0.0001,
+  "n_steps": 512,
+  "batch_size": 128,
+  "n_epochs": 4,
+  "learning_rate": 0.0001,
+  "target_kl": 0.02,
+  "clip_range": 0.2,
+  "status": "POST-HOC exploratory",
+  "finished_ppo_steps": 8192,
+  "interrupted": false,
+  "elapsed_seconds": 978.63
+}

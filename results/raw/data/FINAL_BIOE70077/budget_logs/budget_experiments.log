@@ -1,0 +1,846 @@
+===== BUDGET PART curves =====
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train20_step32768_seed101                      beta=1.118 |u|=0.18 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train20_step65536_seed101                      beta=1.072 |u|=2.15 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train20_step98304_seed101                      beta=1.027 |u|=2.39 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train20_step131072_seed101                     beta=0.8703 |u|=4.30 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train20_step163840_seed101                     beta=0.8811 |u|=4.42 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train20_step196608_seed101                     beta=0.8664 |u|=4.42 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train20_step229376_seed101                     beta=0.8971 |u|=4.36 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train20_step262144_seed101                     beta=0.8253 |u|=4.28 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train20_step32768_seed101                        beta=1.094 |u|=1.56 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train20_step65536_seed101                        beta=1.061 |u|=2.88 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train20_step98304_seed101                        beta=0.9349 |u|=4.44 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train20_step131072_seed101                       beta=0.9709 |u|=4.22 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train20_step163840_seed101                       beta=0.9283 |u|=4.41 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train20_step196608_seed101                       beta=0.9054 |u|=4.61 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train20_step229376_seed101                       beta=0.8996 |u|=4.48 (52s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train20_step262144_seed101                       beta=0.8704 |u|=4.25 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train21_step32768_seed101                      beta=1.057 |u|=2.28 (52s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train21_step65536_seed101                      beta=0.9217 |u|=4.18 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train21_step98304_seed101                      beta=0.8566 |u|=4.28 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train21_step131072_seed101                     beta=0.8511 |u|=4.41 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train21_step163840_seed101                     beta=0.8333 |u|=4.46 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train21_step196608_seed101                     beta=0.8338 |u|=4.58 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train21_step229376_seed101                     beta=0.8063 |u|=4.64 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train21_step262144_seed101                     beta=0.7891 |u|=4.62 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train21_step32768_seed101                        beta=1.013 |u|=2.56 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train21_step65536_seed101                        beta=0.9901 |u|=4.29 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train21_step98304_seed101                        beta=0.9649 |u|=3.88 (52s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train21_step131072_seed101                       beta=0.9429 |u|=4.05 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train21_step163840_seed101                       beta=0.8526 |u|=4.53 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train21_step196608_seed101                       beta=0.8864 |u|=4.47 (58s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train21_step229376_seed101                       beta=0.9232 |u|=4.33 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train21_step262144_seed101                       beta=0.9847 |u|=4.32 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train22_step32768_seed101                      beta=1.093 |u|=1.32 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train22_step65536_seed101                      beta=1.078 |u|=1.34 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train22_step98304_seed101                      beta=0.8178 |u|=4.66 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train22_step131072_seed101                     beta=0.8674 |u|=4.58 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train22_step163840_seed101                     beta=0.9091 |u|=4.65 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train22_step196608_seed101                     beta=0.8853 |u|=4.59 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train22_step229376_seed101                     beta=0.9243 |u|=4.72 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train22_step262144_seed101                     beta=0.9058 |u|=4.75 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train22_step32768_seed101                        beta=1.086 |u|=2.07 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train22_step65536_seed101                        beta=0.963 |u|=3.67 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train22_step98304_seed101                        beta=0.882 |u|=4.04 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train22_step131072_seed101                       beta=0.8803 |u|=4.48 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train22_step163840_seed101                       beta=0.8349 |u|=4.65 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train22_step196608_seed101                       beta=0.8835 |u|=4.58 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train22_step229376_seed101                       beta=0.9029 |u|=4.59 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train22_step262144_seed101                       beta=0.8155 |u|=4.45 (57s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train23_step32768_seed101                      beta=1.11 |u|=0.68 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train23_step65536_seed101                      beta=0.9332 |u|=4.02 (58s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train23_step98304_seed101                      beta=0.8728 |u|=4.65 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train23_step131072_seed101                     beta=0.936 |u|=4.49 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train23_step163840_seed101                     beta=0.8784 |u|=4.86 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train23_step196608_seed101                     beta=0.8363 |u|=4.84 (105s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train23_step229376_seed101                     beta=0.8943 |u|=4.80 (73s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train23_step262144_seed101                     beta=0.8475 |u|=4.82 (59s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train23_step32768_seed101                        beta=1.103 |u|=1.47 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train23_step65536_seed101                        beta=0.9251 |u|=4.46 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train23_step98304_seed101                        beta=0.8965 |u|=4.51 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train23_step131072_seed101                       beta=0.6855 |u|=4.34 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train23_step163840_seed101                       beta=0.749 |u|=4.27 (58s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train23_step196608_seed101                       beta=0.6573 |u|=4.35 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train23_step229376_seed101                       beta=0.6203 |u|=4.51 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train23_step262144_seed101                       beta=0.6944 |u|=4.59 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train24_step32768_seed101                      beta=1.116 |u|=0.14 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train24_step65536_seed101                      beta=1.013 |u|=2.77 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train24_step98304_seed101                      beta=0.9432 |u|=3.67 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train24_step131072_seed101                     beta=0.8435 |u|=4.11 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train24_step163840_seed101                     beta=0.8654 |u|=4.29 (57s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train24_step196608_seed101                     beta=0.8591 |u|=4.48 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train24_step229376_seed101                     beta=0.8732 |u|=4.53 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train24_step262144_seed101                     beta=0.8717 |u|=4.56 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train24_step32768_seed101                        beta=1.103 |u|=0.94 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train24_step65536_seed101                        beta=0.9907 |u|=3.34 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train24_step98304_seed101                        beta=0.8837 |u|=4.45 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train24_step131072_seed101                       beta=0.8772 |u|=4.72 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train24_step163840_seed101                       beta=0.9053 |u|=4.66 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train24_step196608_seed101                       beta=0.8737 |u|=4.71 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train24_step229376_seed101                       beta=0.9052 |u|=4.76 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train24_step262144_seed101                       beta=0.8156 |u|=4.69 (53s)
+===== BUDGET PART repeat =====
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train20_repeat25_seed101                       beta=0.1083 |u|=4.62 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train20_repeat25_seed102                       beta=0.1107 |u|=4.49 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train20_repeat25_seed103                       beta=0.1605 |u|=4.53 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train20_repeat25_seed101                         beta=0.3142 |u|=3.59 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train20_repeat25_seed102                         beta=0.2373 |u|=4.08 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train20_repeat25_seed103                         beta=0.2032 |u|=4.40 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train21_repeat25_seed101                       beta=0.03665 |u|=4.89 (57s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train21_repeat25_seed102                       beta=0.04396 |u|=5.00 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train21_repeat25_seed103                       beta=0.02615 |u|=4.99 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train21_repeat25_seed101                         beta=0.04464 |u|=4.91 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train21_repeat25_seed102                         beta=0.162 |u|=4.48 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train21_repeat25_seed103                         beta=0.1312 |u|=4.64 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train22_repeat25_seed101                       beta=0.06579 |u|=4.74 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train22_repeat25_seed102                       beta=0.09862 |u|=4.73 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train22_repeat25_seed103                       beta=0.04165 |u|=4.85 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train22_repeat25_seed101                         beta=0.07733 |u|=4.77 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train22_repeat25_seed102                         beta=0.1777 |u|=4.41 (57s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train22_repeat25_seed103                         beta=0.1115 |u|=4.75 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train23_repeat25_seed101                       beta=0.1747 |u|=4.38 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train23_repeat25_seed102                       beta=0.1411 |u|=4.61 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train23_repeat25_seed103                       beta=0.06834 |u|=4.93 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train23_repeat25_seed101                         beta=0.1403 |u|=4.46 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train23_repeat25_seed102                         beta=0.09196 |u|=4.87 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train23_repeat25_seed103                         beta=0.1522 |u|=4.55 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train24_repeat25_seed101                       beta=0.1798 |u|=4.40 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train24_repeat25_seed102                       beta=0.1555 |u|=4.52 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train24_repeat25_seed103                       beta=0.1889 |u|=4.40 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train24_repeat25_seed101                         beta=0.1765 |u|=4.40 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train24_repeat25_seed102                         beta=0.2224 |u|=4.25 (59s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train24_repeat25_seed103                         beta=0.1328 |u|=4.56 (54s)
+===== BUDGET PART zeros =====
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train20_burst25_zeros_seed101                  beta=0.697 |u|=4.35 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train20_burst25_zeros_seed102                  beta=0.7051 |u|=4.34 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train20_burst25_zeros_seed103                  beta=0.7995 |u|=4.37 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train20_burst25_zeros_seed101                    beta=0.6797 |u|=4.43 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train20_burst25_zeros_seed102                    beta=0.709 |u|=4.49 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train20_burst25_zeros_seed103                    beta=0.7922 |u|=4.44 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train21_burst25_zeros_seed101                  beta=0.8642 |u|=3.75 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train21_burst25_zeros_seed102                  beta=0.8928 |u|=3.74 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train21_burst25_zeros_seed103                  beta=1.017 |u|=3.75 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train21_burst25_zeros_seed101                    beta=1.008 |u|=3.58 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train21_burst25_zeros_seed102                    beta=0.9557 |u|=3.66 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train21_burst25_zeros_seed103                    beta=1.144 |u|=3.65 (59s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train22_burst25_zeros_seed101                  beta=0.7852 |u|=4.21 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train22_burst25_zeros_seed102                  beta=0.7697 |u|=4.26 (61s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train22_burst25_zeros_seed103                  beta=0.8989 |u|=4.20 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train22_burst25_zeros_seed101                    beta=0.9019 |u|=3.79 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train22_burst25_zeros_seed102                    beta=0.9059 |u|=3.82 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train22_burst25_zeros_seed103                    beta=1.051 |u|=3.75 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train23_burst25_zeros_seed101                  beta=0.9107 |u|=4.36 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train23_burst25_zeros_seed102                  beta=0.889 |u|=4.28 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train23_burst25_zeros_seed103                  beta=1.035 |u|=4.25 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train23_burst25_zeros_seed101                    beta=0.7714 |u|=3.98 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train23_burst25_zeros_seed102                    beta=0.8011 |u|=3.95 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train23_burst25_zeros_seed103                    beta=0.9301 |u|=3.96 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train24_burst25_zeros_seed101                  beta=0.9545 |u|=3.70 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train24_burst25_zeros_seed102                  beta=0.9098 |u|=3.75 (64s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train24_burst25_zeros_seed103                  beta=1.04 |u|=3.69 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train24_burst25_zeros_seed101                    beta=0.7825 |u|=4.41 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train24_burst25_zeros_seed102                    beta=0.7845 |u|=4.41 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train24_burst25_zeros_seed103                    beta=0.9272 |u|=4.35 (55s)
+===== BUDGET PART curves =====
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train25_step32768_seed101                      beta=1.114 |u|=0.40 (52s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train25_step65536_seed101                      beta=0.9984 |u|=2.62 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train25_step98304_seed101                      beta=0.8289 |u|=4.20 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train25_step131072_seed101                     beta=0.701 |u|=4.32 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train25_step163840_seed101                     beta=0.6706 |u|=4.34 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train25_step196608_seed101                     beta=0.1065 |u|=4.58 (52s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train25_step229376_seed101                     beta=0.1677 |u|=4.62 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train25_step262144_seed101                     beta=0.07843 |u|=4.70 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train25_step32768_seed101                        beta=1.116 |u|=0.37 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train25_step65536_seed101                        beta=1.093 |u|=1.43 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train25_step98304_seed101                        beta=0.9559 |u|=4.09 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train25_step131072_seed101                       beta=0.9222 |u|=4.25 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train25_step163840_seed101                       beta=0.8978 |u|=4.54 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train25_step196608_seed101                       beta=0.7449 |u|=4.55 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train25_step229376_seed101                       beta=0.8291 |u|=4.61 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train25_step262144_seed101                       beta=0.6708 |u|=4.67 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train26_step32768_seed101                      beta=1.101 |u|=1.03 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train26_step65536_seed101                      beta=1.002 |u|=2.99 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train26_step98304_seed101                      beta=0.9149 |u|=4.51 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train26_step131072_seed101                     beta=0.8281 |u|=4.58 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train26_step163840_seed101                     beta=0.8522 |u|=4.59 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train26_step196608_seed101                     beta=0.8669 |u|=4.66 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train26_step229376_seed101                     beta=0.8819 |u|=4.67 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train26_step262144_seed101                     beta=0.8203 |u|=4.76 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train26_step32768_seed101                        beta=1.088 |u|=1.20 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train26_step65536_seed101                        beta=0.9218 |u|=3.68 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train26_step98304_seed101                        beta=0.9333 |u|=4.29 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train26_step131072_seed101                       beta=0.9049 |u|=4.49 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train26_step163840_seed101                       beta=0.9055 |u|=4.18 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train26_step196608_seed101                       beta=0.8908 |u|=4.64 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train26_step229376_seed101                       beta=0.8676 |u|=4.32 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train26_step262144_seed101                       beta=0.8367 |u|=4.26 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train27_step32768_seed101                      beta=1.097 |u|=1.34 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train27_step65536_seed101                      beta=0.9726 |u|=4.22 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train27_step98304_seed101                      beta=1.065 |u|=2.71 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train27_step131072_seed101                     beta=0.979 |u|=4.24 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train27_step163840_seed101                     beta=0.9298 |u|=4.28 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train27_step196608_seed101                     beta=0.9123 |u|=3.95 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train27_step229376_seed101                     beta=0.8476 |u|=4.37 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train27_step262144_seed101                     beta=0.8558 |u|=4.51 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train27_step32768_seed101                        beta=1.112 |u|=0.50 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train27_step65536_seed101                        beta=0.9036 |u|=4.10 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train27_step98304_seed101                        beta=0.9066 |u|=4.68 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train27_step131072_seed101                       beta=0.9049 |u|=4.51 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train27_step163840_seed101                       beta=0.941 |u|=4.45 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train27_step196608_seed101                       beta=0.8922 |u|=4.36 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train27_step229376_seed101                       beta=0.897 |u|=4.23 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train27_step262144_seed101                       beta=0.7969 |u|=4.38 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train28_step32768_seed101                      beta=1.056 |u|=2.42 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train28_step65536_seed101                      beta=1.106 |u|=0.96 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train28_step98304_seed101                      beta=0.9583 |u|=3.80 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train28_step131072_seed101                     beta=0.8311 |u|=4.58 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train28_step163840_seed101                     beta=0.8775 |u|=4.36 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train28_step196608_seed101                     beta=0.7541 |u|=4.73 (57s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train28_step229376_seed101                     beta=0.3504 |u|=4.38 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train28_step262144_seed101                     beta=0.1488 |u|=4.36 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train28_step32768_seed101                        beta=1.114 |u|=0.37 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train28_step65536_seed101                        beta=0.934 |u|=3.83 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train28_step98304_seed101                        beta=0.9029 |u|=4.46 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train28_step131072_seed101                       beta=0.8869 |u|=4.51 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train28_step163840_seed101                       beta=0.894 |u|=4.53 (57s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train28_step196608_seed101                       beta=0.8169 |u|=4.59 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train28_step229376_seed101                       beta=0.8698 |u|=4.61 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train28_step262144_seed101                       beta=0.827 |u|=4.56 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train29_step32768_seed101                      beta=1.107 |u|=0.72 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train29_step65536_seed101                      beta=1.031 |u|=2.50 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train29_step98304_seed101                      beta=0.8882 |u|=4.44 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train29_step131072_seed101                     beta=0.8864 |u|=4.07 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train29_step163840_seed101                     beta=0.885 |u|=4.07 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train29_step196608_seed101                     beta=0.8927 |u|=4.51 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train29_step229376_seed101                     beta=0.8198 |u|=4.78 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train29_step262144_seed101                     beta=0.8798 |u|=4.67 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train29_step32768_seed101                        beta=1.112 |u|=0.51 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train29_step65536_seed101                        beta=1.005 |u|=2.63 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train29_step98304_seed101                        beta=1.091 |u|=1.84 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train29_step131072_seed101                       beta=0.9413 |u|=4.32 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train29_step163840_seed101                       beta=0.9441 |u|=4.50 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train29_step196608_seed101                       beta=0.8864 |u|=4.72 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train29_step229376_seed101                       beta=0.871 |u|=4.64 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train29_step262144_seed101                       beta=0.888 |u|=4.72 (54s)
+===== BUDGET PART repeat =====
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train25_repeat25_seed101                       beta=0.1737 |u|=4.40 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train25_repeat25_seed102                       beta=0.09163 |u|=4.54 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train25_repeat25_seed103                       beta=0.1765 |u|=4.42 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train25_repeat25_seed101                         beta=0.1105 |u|=4.70 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train25_repeat25_seed102                         beta=0.1225 |u|=4.89 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train25_repeat25_seed103                         beta=0.1847 |u|=4.42 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train26_repeat25_seed101                       beta=0.08723 |u|=4.59 (57s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train26_repeat25_seed102                       beta=0.1048 |u|=4.57 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train26_repeat25_seed103                       beta=0.223 |u|=4.18 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train26_repeat25_seed101                         beta=0.07474 |u|=4.72 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train26_repeat25_seed102                         beta=0.09721 |u|=4.62 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train26_repeat25_seed103                         beta=0.08126 |u|=4.80 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train27_repeat25_seed101                       beta=0.1776 |u|=4.32 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train27_repeat25_seed102                       beta=0.1189 |u|=4.55 (57s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train27_repeat25_seed103                       beta=0.1987 |u|=4.36 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train27_repeat25_seed101                         beta=0.2886 |u|=3.89 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train27_repeat25_seed102                         beta=0.0989 |u|=4.69 (60s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train27_repeat25_seed103                         beta=0.3191 |u|=3.83 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train28_repeat25_seed101                       beta=0.2115 |u|=4.11 (53s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train28_repeat25_seed102                       beta=0.2708 |u|=4.12 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train28_repeat25_seed103                       beta=0.1295 |u|=4.47 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train28_repeat25_seed101                         beta=0.1214 |u|=4.68 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train28_repeat25_seed102                         beta=0.1217 |u|=4.54 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train28_repeat25_seed103                         beta=0.1785 |u|=4.52 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train29_repeat25_seed101                       beta=0.107 |u|=4.71 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train29_repeat25_seed102                       beta=0.1877 |u|=4.22 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train29_repeat25_seed103                       beta=0.216 |u|=4.19 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train29_repeat25_seed101                         beta=0.144 |u|=4.47 (58s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train29_repeat25_seed102                         beta=0.02664 |u|=4.96 (61s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train29_repeat25_seed103                         beta=0.09607 |u|=4.55 (54s)
+===== BUDGET PART zeros =====
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train25_burst25_zeros_seed101                  beta=0.1146 |u|=4.27 (57s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train25_burst25_zeros_seed102                  beta=0.1045 |u|=4.36 (57s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train25_burst25_zeros_seed103                  beta=0.1303 |u|=4.30 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train25_burst25_zeros_seed101                    beta=0.6247 |u|=4.27 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train25_burst25_zeros_seed102                    beta=0.6013 |u|=4.22 (59s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train25_burst25_zeros_seed103                    beta=0.7511 |u|=4.25 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train26_burst25_zeros_seed101                  beta=0.8629 |u|=3.91 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train26_burst25_zeros_seed102                  beta=0.8765 |u|=3.85 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train26_burst25_zeros_seed103                  beta=1.008 |u|=3.88 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train26_burst25_zeros_seed101                    beta=0.8866 |u|=3.45 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train26_burst25_zeros_seed102                    beta=0.8944 |u|=3.49 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train26_burst25_zeros_seed103                    beta=1.013 |u|=3.49 (66s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train27_burst25_zeros_seed101                  beta=0.9142 |u|=3.77 (55s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train27_burst25_zeros_seed102                  beta=0.8971 |u|=3.86 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train27_burst25_zeros_seed103                  beta=1.038 |u|=3.79 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train27_burst25_zeros_seed101                    beta=0.7673 |u|=4.13 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train27_burst25_zeros_seed102                    beta=0.8039 |u|=4.14 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train27_burst25_zeros_seed103                    beta=0.9159 |u|=4.06 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train28_burst25_zeros_seed101                  beta=0.2352 |u|=4.00 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train28_burst25_zeros_seed102                  beta=0.1324 |u|=4.00 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train28_burst25_zeros_seed103                  beta=0.2688 |u|=4.01 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train28_burst25_zeros_seed101                    beta=0.8765 |u|=3.75 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train28_burst25_zeros_seed102                    beta=0.8818 |u|=3.82 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train28_burst25_zeros_seed103                    beta=1.02 |u|=3.76 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train29_burst25_zeros_seed101                  beta=0.902 |u|=3.76 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train29_burst25_zeros_seed102                  beta=0.9399 |u|=3.68 (63s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  standard_train29_burst25_zeros_seed103                  beta=1.05 |u|=3.78 (54s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train29_burst25_zeros_seed101                    beta=0.9245 |u|=4.10 (57s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train29_burst25_zeros_seed102                    beta=0.8894 |u|=4.10 (56s)
+No temporal drift events!
+DBS affects 64 neurons, min=0.654 & max=1.0
+  robust_train29_burst25_zeros_seed103                    beta=1.002 |u|=4.18 (54s)
