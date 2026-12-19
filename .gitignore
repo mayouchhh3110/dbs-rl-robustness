@@ -8,6 +8,5 @@ __pycache__/
 DBS-Gym/
 # trained models are attached to the GitHub release, not committed
 *.zip
-*.npz
 # never commit secrets
 .env

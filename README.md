@@ -2,7 +2,7 @@
 
 BIOE70077 Reinforcement Learning for Bioengineers, Imperial College London, 2026-27.
 Author: May Tazi Mezalek (CID 02500919).
-Repository: https://github.com/mayouchhh3110/dbs-rl-robustness (this submission is tag `v1.1`).
+Repository: https://github.com/mayouchhh3110/dbs-rl-robustness (this submission is tag `v1.2`).
 
 ## Coursework task
 
@@ -81,11 +81,11 @@ cd DBS-Gym                     # every command below is run from the DBS-Gym roo
 ```
 
 `setup_dbsgym.sh` also copies `results/raw/data/` into `DBS-Gym/data/`, so the analysis can be
-rerun without retraining.
+rerun without retraining. Per-episode action traces (`seed*_*.npz`: stimulation amplitudes, loss mask and rewards for every decision) are included next to each main and 4x-budget evaluation CSV; the full LFP traces were left out for size.
 
 Trained models (50 final agents: 20 at 65,536 steps, 20 at 262,144 steps, 10 persistence-aware)
-are attached to the v1.1 release:
-https://github.com/mayouchhh3110/dbs-rl-robustness/releases/tag/v1.1 (`trained_models_v1.0.zip`).
+are attached to the v1.2 release:
+https://github.com/mayouchhh3110/dbs-rl-robustness/releases/tag/v1.2 (`trained_models_v1.0.zip`).
 Unzip it in the DBS-Gym root: it restores each `ppo_last.zip` at the path recorded in the
 `*.path` files. Intermediate checkpoints are not included because of their size.
 
